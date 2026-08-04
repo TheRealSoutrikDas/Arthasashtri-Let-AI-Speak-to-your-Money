@@ -31,7 +31,7 @@ The design goal was **auditability**: every agent's output passes through a Comp
 
 ## Architecture
 
-![Architecture](docs/architecture.svg)
+![Architecture](docs/architecture.png)
 
 The editable source is [`docs/architecture.drawio`](docs/architecture.drawio) — open with [draw.io](https://app.diagrams.net). Page 1 is this overview; page 2 details the sub-agent pipelines and the registration handshake.
 
